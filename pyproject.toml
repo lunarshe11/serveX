@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "servex-cli"
+version = "1.0.0"
+description = "a simple and powerful local http server"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "lunarshe11"}]
+keywords = ["http-server", "cli", "python", "static-files"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent"]
+
+[project.scripts]
+servex = "servex.cli:main"
+
+[tool.setuptools]
+packages = ["servex"]
